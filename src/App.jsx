@@ -108,14 +108,24 @@ export default function App() {
               <span className="inline-flex rounded-md bg-black/[0.04] px-2.5 py-1 font-mono text-[10.5px] font-semibold uppercase tracking-[0.08em] text-muted">
                 Featured product
               </span>
-              <h3 className="font-display mt-4 text-xl font-bold text-ink">Plain Old Math</h3>
+              <h3 className="font-display mt-4 text-xl font-bold text-ink">
+                <a href="https://plainoldmath.com" className="hover:text-coral-nav">
+                  Plain Old Math
+                </a>
+              </h3>
               <p className="mt-2.5 text-[14.5px] leading-relaxed text-body">
                 A simple, approachable math tool designed to help kids practice skills, build
                 confidence, and keep progress visible over time.
               </p>
               <p className="mt-4 text-[13px] text-muted">
-                Early public-facing project from Harper Hill Digital.
+                Now live from Harper Hill Digital.
               </p>
+              <a
+                href="https://plainoldmath.com"
+                className="mt-5 inline-block text-[14.5px] font-bold text-coral-nav hover:opacity-80"
+              >
+                Visit plainoldmath.com →
+              </a>
             </div>
 
             <div className="rounded-2xl border border-black/[0.06] bg-white p-7">
