@@ -12,12 +12,12 @@ npm run dev
 ## Deployment
 
 Hosted on Netlify as the `harper-hill-digital` site (`harperhilldigital.com`,
-project ID `68bc9578-2d86-4523-a508-2368b33bdaea`).
+project ID `68bc9578-2d86-4523-a508-2368b33bdaea`). The site belongs to the
+Netlify account tied to Glenn's personal Gmail, **not** the harperhilldigital.com
+Netlify account (that one has no sites).
 
 Pushing to `main` on GitHub does **not** by itself trigger a Netlify build —
-verify in the Netlify dashboard (Site configuration → Build & deploy) whether
-continuous deployment from `gmhurley/harper-hill-digital` is enabled. If not,
-deploy manually:
+continuous deployment is not set up (confirmed 2026-12-18), so deploy manually:
 
 ```
 npm run build
